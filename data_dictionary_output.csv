@@ -1,0 +1,23 @@
+Column Name,Data Type,Description,Example
+referral_details_id,Integer,Unique ID of the referral log entry (detail of the referral event).,101
+referral_id,String,Unique ID of the referral record.,9331c8f144dad5a3...
+referral_source,String,"Source where the referral was created (User Sign Up, Draft Transaction, Lead).",User Sign Up
+referral_source_category,String,"High-level category of referral source (Online, Offline, or lead category).",Online
+referral_at,Datetime,Local time when the referral was created.,2023-06-15 14:35:00
+referrer_id,String,Unique ID of the existing user who referred the new user.,2c71c5d66c7e12a0...
+referrer_name,String,Name of the referrer.,John Doe
+referrer_phone_number,String,Phone number of the referrer.,123-456-7890
+referrer_homeclub,String,Name/code of the referrer's home club.,PERMATA HIJAU
+referee_id,String,ID of the new user / lead who was referred.,f12348hbsdkjkfhkjdf
+referee_name,String,Name of the new user / lead.,Jhon Doe
+referee_phone,String,Phone number of the new user / lead.,987-654-3210
+referral_status,String,"Status of the referral (e.g. Berhasil, Menunggu, Tidak Berhasil).",Berhasil
+num_reward_days,Integer,Number of days between `referral_at` and `reward_granted_at`.,30
+transaction_id,String,"ID of the transaction linked to this referral, if any.",1d1eb8a9e864a1cc...
+transaction_status,String,Status of the transaction (e.g. PAID).,PAID
+transaction_at,Datetime,Local time when the transaction occurred.,2023-06-20 10:00:00
+transaction_location,String,Location/club where the transaction took place.,BENHIL
+transaction_type,String,Type of transaction (e.g. NEW).,NEW
+updated_at,Datetime,Local time when the referral record was last updated.,2023-06-21 12:00:00
+reward_granted_at,Datetime,Local time when the referral reward was granted to the referee.,2023-06-30 14:00:00
+is_business_logic_valid,Boolean,"TRUE if the referral reward satisfies the defined business rules, otherwise FALSE.",TRUE
